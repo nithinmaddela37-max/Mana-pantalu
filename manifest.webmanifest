@@ -1,0 +1,8 @@
+{
+  "name": "Mana Pantalu",
+  "short_name": "Mana Pantalu",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8f2",
+  "theme_color": "#176b3a"
+}
